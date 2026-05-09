@@ -1,0 +1,50 @@
+[
+  {
+    "id": "talk1",
+    "title": "Introduction to WebAssembly",
+    "speakers": ["Alice Wonderland"],
+    "category": ["Web Development", "Performance"],
+    "duration": 60,
+    "description": "A deep dive into WebAssembly, its benefits, and how to get started with it for high-performance web applications."
+  },
+  {
+    "id": "talk2",
+    "title": "Modern CSS Layouts with Flexbox and Grid",
+    "speakers": ["Bob Thebuilder"],
+    "category": ["Frontend", "CSS"],
+    "duration": 60,
+    "description": "Master the art of responsive design using modern CSS Flexbox and Grid techniques."
+  },
+  {
+    "id": "talk3",
+    "title": "State Management in React with Hooks",
+    "speakers": ["Charlie Chaplin", "Diana Prince"],
+    "category": ["Frontend", "React", "JavaScript"],
+    "duration": 60,
+    "description": "Explore effective state management patterns in React applications using functional components and hooks."
+  },
+  {
+    "id": "talk4",
+    "title": "Demystifying Microservices with Node.js",
+    "speakers": ["Eve Adams"],
+    "category": ["Backend", "Node.js", "Architecture"],
+    "duration": 60,
+    "description": "Learn how to build and deploy scalable microservices using Node.js and best practices."
+  },
+  {
+    "id": "talk5",
+    "title": "Securing Your APIs: A Practical Guide",
+    "speakers": ["Frankenstein Monster"],
+    "category": ["Security", "Backend"],
+    "duration": 60,
+    "description": "Hands-on strategies and tools to secure your APIs from common vulnerabilities."
+  },
+  {
+    "id": "talk6",
+    "title": "Introduction to Quantum Computing for Developers",
+    "speakers": ["Grace Hopper"],
+    "category": ["Emerging Tech", "Quantum Computing"],
+    "duration": 60,
+    "description": "An accessible introduction to the principles of quantum computing and its potential impact on software development."
+  }
+]

@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #333;
+}
+
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: 20px auto;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#search-section {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#category-search {
+    width: 80%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+#schedule {
+    margin-top: 30px;
+}
+
+.talk-entry {
+    background-color: #e9e9e9;
+    border-left: 5px solid #007bff;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+}
+
+.talk-entry.break {
+    background-color: #ffc107;
+    border-left: 5px solid #d39e00;
+}
+
+.talk-time {
+    font-weight: bold;
+    color: #0056b3;
+    margin-bottom: 5px;
+}
+
+.talk-entry.break .talk-time {
+    color: #856404;
+}
+
+.talk-title {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+    color: #007bff;
+}
+
+.talk-entry.break .talk-title {
+    color: #856404;
+}
+
+.talk-speakers {
+    font-style: italic;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.talk-category {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.talk-description {
+    font-size: 0.95rem;
+    color: #444;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: #fff;
+    margin-top: 30px;
+}
+
+@media (min-width: 768px) {
+    .talk-entry {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .talk-time {
+        flex-basis: 120px;
+        flex-shrink: 0;
+        margin-right: 20px;
+    }
+
+    .talk-details {
+        flex-grow: 1;
+    }
+}
